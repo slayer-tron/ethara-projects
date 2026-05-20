@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "ethara-daksh"
+  },
+  "targets": {
+    "ethara-daksh": {
+      "hosting": {
+        "taskmanager": [
+          "dakshbhadouria-task-manager"
+        ],
+        "main": [
+          "ethara-daksh"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
